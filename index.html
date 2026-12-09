@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuvro Works — Modern Browser Tools</title>
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #06b6d4; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; padding: 48px 20px; }
+    .container { max-width: 760px; margin: 0 auto; }
+    header { margin-bottom: 48px; }
+    .brand { font-size: 0.9rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+    h1 { font-size: 2.2rem; margin-bottom: 12px; }
+    .subtitle { color: var(--muted); font-size: 1.1rem; }
+    .card { background: var(--card); border: 1px solid #334155; border-radius: 12px; padding: 28px; margin-bottom: 24px; }
+    .card h2 { font-size: 1.4rem; margin-bottom: 8px; }
+    .badge { display: inline-block; background: rgba(6, 182, 212, 0.15); color: var(--accent); font-size: 0.8rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; margin-bottom: 14px; }
+    ul { margin: 16px 0 20px 20px; color: #cbd5e1; }
+    li { margin-bottom: 6px; }
+    .links { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 20px; }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #1e293b; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Nuvro Works</div>
+      <h1>Fast, privacy-first software tools.</h1>
+      <p class="subtitle">We build lightweight, local-first Chrome extensions and productivity utilities with transparent one-time pricing.</p>
+    </header>
+
+    <section class="card">
+      <span class="badge">Chrome Extension</span>
+      <h2>CellMint — Table &amp; List Extractor to Excel/CSV</h2>
+      <p style="color: #cbd5e1;">Extract HTML tables, repeating lists, and modern WAI-ARIA data grids (AG Grid, Notion, Airtable, Jira) directly from your browser into clean Excel (<code>.xlsx</code>), CSV, or JSON files.</p>
+      <ul>
+        <li><strong>100% Local Processing:</strong> Your extracted data never leaves your browser.</li>
+        <li><strong>Excel-Ready Cleaning:</strong> Automatic currency and number normalization, formula-injection protection, and UTF-8 BOM support.</li>
+        <li><strong>Simple Pricing:</strong> Free tier up to 100 rows; Pro Lifetime License ($19 USD one-time, no subscriptions).</li>
+      </ul>
+      <div class="links">
+        <a href="./cellmint/privacy.html">Privacy Policy</a>
+        <a href="mailto:nuvroworks@gmail.com">Support &amp; Contact</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Nuvro Works. All rights reserved. Contact: <a href="mailto:nuvroworks@gmail.com">nuvroworks@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
